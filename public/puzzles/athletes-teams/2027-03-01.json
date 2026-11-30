@@ -1,0 +1,9 @@
+{
+  "date": "2027-03-01",
+  "category": "athletes-teams",
+  "start": "NFL-p-00-0020536",
+  "end": "NFL-p-00-0035717",
+  "tag": "NFL",
+  "graph": "graphs/athletes-nfl.json",
+  "number": 425
+}
