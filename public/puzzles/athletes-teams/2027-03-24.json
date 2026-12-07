@@ -1,0 +1,9 @@
+{
+  "date": "2027-03-24",
+  "category": "athletes-teams",
+  "start": "NBA-p-bookede01",
+  "end": "NBA-p-gasolpa01",
+  "tag": "NBA",
+  "graph": "graphs/athletes-nba.json",
+  "number": 448
+}
