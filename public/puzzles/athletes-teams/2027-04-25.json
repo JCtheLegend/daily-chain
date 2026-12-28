@@ -1,0 +1,9 @@
+{
+  "date": "2027-04-25",
+  "category": "athletes-teams",
+  "start": "NBA-p-rodmade01",
+  "end": "NBA-p-antetgi01",
+  "tag": "NBA",
+  "graph": "graphs/athletes-nba.json",
+  "number": 480
+}
